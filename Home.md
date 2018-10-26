@@ -5,14 +5,21 @@ Indicator / Returns | Name / Params | TODO
 --- | --- | ---
 **[behavioral_techniques](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/behavioral_techniques/behavioral_techniques.py)** | |
 ATH | All Time High | DONE
+dict of lists | ```jhta.ATH(df, price='High')``` |
 LMC | Last Major Correction | DONE
+dict of lists | ```jhta.LMC(df, price='Low')``` |
 PP | Pivot Point | DONE
+dict of lists | ```jhta.PP(df)``` |
 FIBOPR | Fibonacci Price Retracements | DONE
+dict of lists | ```jhta.FIBOPR(df, price='Close')``` |
 FIBOTR | Fibonacci Time Retracements |
 GANNPR | W. D. Gann Price Retracements | DONE
+dict of lists | ```jhta.GANNPR(df, price='Close')``` |
 GANNTR | W. D. Gann Time Retracements |
 JDN | Julian Day Number | DONE
+jdn | ```jhta.JDN(utc_year, utc_month, utc_day)``` |
 JD | Julian Date | DONE
+jd | ```jhta.JD(utc_year, utc_month, utc_day, utc_hour, utc_minute, utc_second)``` |
 SUNC | Sun Cycle |
 MERCURYC | Mercury Cycle |
 VENUSC | Venus Cycle |
@@ -32,6 +39,7 @@ HT_SINE | Hilbert Transform - SineWave |
 HT_TRENDLINE | Hilbert Transform - Instantaneous Trendline |
 HT_TRENDMODE | Hilbert Transform - Trend vs Cycle Mode |
 TS | Trend Score | DONE
+list | ```jhta.TS(df, n, price='Close')``` |
 **[data](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/data/data.py)** | |
 CSV2DF | CSV file 2 DataFeed | DONE
 dict of lists | ```jhta.CSV2DF(csv_file_path)``` |
@@ -39,20 +47,34 @@ DF2HEIKIN_ASHI | DataFeed 2 Heikin-Ashi DataFeed | DONE
 dict of lists | ```jhta.DF2HEIKIN_ASHI(df)``` |
 **[event_driven](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/event_driven/event_driven.py)** | |
 ASI | Accumulation Swing Index (J. Welles Wilder) | DONE
+list | ```jhta.ASI(df, L)``` |
 SI | Swing Index (J. Welles Wilder) | DONE
+list | ```jhta.SI(df, L)``` |
 **[experimental](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/experimental/experimental.py)** | |
 JH_SAVGP | Swing Average Price - previous Average Price | DONE
+list | ```jhta.JH_SAVGP(df)``` |
 JH_SAVGPS | Swing Average Price - previous Average Price Summation | DONE
+list | ```jhta.JH_SAVGPS(df)``` |
 JH_SCO | Swing Close - Open | DONE
+list | ```jhta.JH_SCO(df)``` |
 JH_SCOS | Swing Close - Open Summation | DONE
+list | ```jhta.JH_SCOS(df)``` |
 JH_SMEDP | Swing Median Price - previous Median Price | DONE
+list | ```jhta.JH_SMEDP(df)``` |
 JH_SMEDPS | Swing Median Price - previous Median Price Summation | DONE
+list | ```jhta.JH_SMEDPS(df)``` |
 JH_SPP | Swing Price - previous Price | DONE
+list | ```jhta.JH_SPP(df, price='Close')``` |
 JH_SPPS | Swing Price - previous Price Summation | DONE
+list | ```jhta.JH_SPPS(df, price='Close')``` |
 JH_STYPP | Swing Typical Price - previous Typical Price | DONE
+list | ```jhta.JH_STYPP(df)``` |
 JH_STYPPS | Swing Typical Price - previous Typical Price Summation | DONE
+list | ```jhta.JH_STYPPS(df)``` |
 JH_SWCLP | Swing Weighted Close Price - previous Weighted Close Price | DONE
+list | ```jhta.JH_SWCLP(df)``` |
 JH_SWCLPS | Swing Weighted Close Price - previous Weighted Close Price Summation | DONE
+list | ```jhta.JH_SWCLPS(df)``` |
 **[math_functions](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/math_functions/math_functions.py)** | |
 EXP | Exponential | DONE
 LOG | Logarithm | DONE
@@ -93,6 +115,7 @@ SUM | Summation | DONE
 ADX | Average Directional Movement Index |
 ADXR | Average Directional Movement Index Rating |
 APO | Absolute Price Oscillator | DONE
+list | ```jhta.APO(df, n_fast, n_slow, price='Close')``` |
 AROON | Aroon |
 AROONOSC | Aroon Oscillator |
 BOP | Balance Of Power |
@@ -100,6 +123,7 @@ CCI | Commodity Channel Index |
 CMO | Chande Momentum Oscillator |
 DX | Directional Movement Index |
 IMI | Intraday Momentum Index | DONE
+list | ```jhta.IMI(df)``` |
 MACD | Moving Average Convergence/Divergence |
 MACDEXT | MACD with controllable MA type |
 MACDFIX | Moving Average Convergence/Divergence Fix 12/26 |
@@ -107,6 +131,7 @@ MFI | Money Flow Index |
 MINUS_DI | Minus Directional Indicator |
 MINUS_DM | Minus Directional Movement |
 MOM | Momentum | DONE
+list | ```jhta.MOM(df, n, price='Close')``` |
 PLUS_DI | Plus Directional Indicator |
 PLUS_DM | Plus Directional Movement |
 PPO | Percentage Price Oscillator |
@@ -121,9 +146,12 @@ STOCHRSI | Stochastic Relative Strength Index |
 TRIX | 1-day Rate-Of-Change (ROC) of a Triple Smooth EMA |
 ULTOSC | Ultimate Oscillator |
 WILLR | Williams' %R | DONE
+list | ```jhta.WILLR(df, n)``` |
 **[overlap_studies](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/overlap_studies/overlap_studies.py)** | |
 BBANDS | Bollinger Bands | DONE
+dict of lists | ```jhta.BBANDS(df, n, f=2)``` |
 BBANDW | Bollinger Band Width | DONE
+list | ```jhta.BBANDW(df, n, f=2)``` |
 DEMA | Double Exponential Moving Average |
 EMA | Exponential Moving Average |
 KAMA | Kaufman Adaptive Moving Average |
@@ -131,14 +159,20 @@ MA | Moving Average |
 MAMA | MESA Adaptive Moving Average |
 MAVP | Moving Average with Variable Period |
 MIDPOINT | MidPoint over period | DONE
+list | ```jhta.MIDPOINT(df, n, price='Close')``` |
 MIDPRICE | MidPoint Price over period | DONE
+list | ```jhta.MIDPRICE(df, n)``` |
 MMR | Mayer Multiple Ratio | DONE
+list | ```jhta.MMR(df, n=200, price='Close')``` |
 SAR | Parabolic SAR | DONE
+list | ```jhta.SAR(df, af_step=.02, af_max=.2)``` |
 SAREXT | Parabolic SAR - Extended |
 SMA | Simple Moving Average | DONE
+list | ```jhta.SMA(df, n, price='Close')``` |
 T3 | Triple Exponential Moving Average (T3) |
 TEMA | Triple Exponential Moving Average |
 TRIMA | Triangular Moving Average | DONE
+list | ```jhta.TRIMA(df, n, price='Close')``` |
 WMA | Weighted Moving Average |
 **[pattern_recognition](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/pattern_recognition/pattern_recognition.py)** | |
 CDL2CROWS | Two Crows |
@@ -204,27 +238,45 @@ CDLUPSIDEGAP2CROWS | Upside Gap Two Crows |
 CDLXSIDEGAP3METHODS | Upside/Downside Gap Three Methods |
 **[price_transform](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/price_transform/price_transform.py)** | |
 AVGPRICE | Average Price | DONE
+list | ```jhta.AVGPRICE(df)``` |
 MEDPRICE | Median Price | DONE
+list | ```jhta.MEDPRICE(df)``` |
 TYPPRICE | Typical Price | DONE
+list | ```jhta.TYPPRICE(df)``` |
 WCLPRICE | Weighted Close Price | DONE
+list | ```jhta.WCLPRICE(df)``` |
 **[statistic_functions](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/statistic_functions/statistic_functions.py)** | |
 MEAN | Arithmetic mean (average) of data | DONE
+list | ```jhta.MEAN(df, n, price='Close')``` |
 HARMONIC_MEAN | Harmonic mean of data | DONE
+list | ```jhta.HARMONIC_MEAN(df, n, price='Close')``` |
 MEDIAN | Median (middle value) of data | DONE
+list | ```jhta.MEDIAN(df, n, price='Close')``` |
 MEDIAN_LOW | Low median of data | DONE
+list | ```jhta.MEDIAN_LOW(df, n, price='Close')``` |
 MEDIAN_HIGH | High median of data | DONE
+list | ```jhta.MEDIAN_HIGH(df, n, price='Close')``` |
 MEDIAN_GROUPED | Median, or 50th percentile, of grouped data | DONE
+list | ```jhta.MEDIAN_GROUPED(df, n, price='Close', interval=1)``` |
 MODE | Mode (most common value) of discrete data | DONE
+list | ```jhta.MODE(df, n, price='Close')``` |
 PSTDEV | Population standard deviation of data | DONE
+list | ```jhta.PSTDEV(df, n, price='Close', mu=None)``` |
 PVARIANCE | Population variance of data | DONE
+list | ```jhta.PVARIANCE(df, n, price='Close', mu=None)``` |
 STDEV | Sample standard deviation of data | DONE
+list | ```jhta.STDEV(df, n, price='Close', xbar=None)``` |
 VARIANCE | Sample variance of data | DONE
+list | ```jhta.VARIANCE(df, n, price='Close', xbar=None)``` |
 **[volatility_indicators](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/volatility_indicators/volatility_indicators.py)** | |
 ATR | Average True Range | DONE
+list | ```jhta.ATR(df, n)``` |
 NATR | Normalized Average True Range |
 TRANGE | True Range | DONE
+list | ```jhta.TRANGE(df)``` |
 **[volume_indicators](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/volume_indicators/volume_indicators.py)** | |
 AD | Chaikin A/D Line | DONE
+list | ```jhta.AD(df)``` |
 ADOSC | Chaikin A/D Oscillator |
 OBV | On Balance Volume | DONE
-
+list | ```jhta.OBV(df)``` |
