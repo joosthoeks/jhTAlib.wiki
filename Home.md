@@ -34,9 +34,9 @@ HT_TRENDMODE | Hilbert Transform - Trend vs Cycle Mode |
 TS | Trend Score | DONE
 **[data](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/data/data.py)** | |
 CSV2DF | CSV file 2 DataFeed | DONE
-df_dict of lists | ```jhta.CSV2DF(csv_file_path)``` |
+dict of lists | ```jhta.CSV2DF(csv_file_path)``` |
 DF2HEIKIN_ASHI | DataFeed 2 Heikin-Ashi DataFeed | DONE
-df_dict of lists | ```jhta.DF2HEIKIN_ASHI(df)``` |
+dict of lists | ```jhta.DF2HEIKIN_ASHI(df)``` |
 **[event_driven](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/event_driven/event_driven.py)** | |
 ASI | Accumulation Swing Index (J. Welles Wilder) | DONE
 SI | Swing Index (J. Welles Wilder) | DONE
