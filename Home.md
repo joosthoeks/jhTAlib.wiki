@@ -77,40 +77,71 @@ JH_SWCLPS | Swing Weighted Close Price - previous Weighted Close Price Summation
 list | ```jhta.JH_SWCLPS(df)``` |
 **[math_functions](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/math_functions/math_functions.py)** | |
 EXP | Exponential | DONE
+list | ```jhta.EXP(df, price='Close')``` |
 LOG | Logarithm | DONE
+list | ```jhta.LOG(df, price='Close')``` |
 LOG10 | Base-10 Logarithm | DONE
+list | ```jhta.LOG10(df, price='Close')``` |
 SQRT | Square Root | DONE
+list | ```jhta.SQRT(df, price='Close')``` |
 ACOS | Arc Cosine | DONE
+list | ```jhta.ACOS(df, price='Close')``` |
 ASIN | Arc Sine | DONE
+list | ```jhta.ASIN(df, price='Close')``` |
 ATAN | Arc Tangent | DONE
+list | ```jhta.ATAN(df, price='Close')``` |
 COS | Cosine | DONE
+list | ```jhta.COS(df, price='Close')``` |
 SIN | Sine | DONE
+list | ```jhta.SIN(df, price='Close')``` |
 TAN | Tangent | DONE
+list | ```jhta.TAN(df, price='Close')``` |
 ACOSH | Inverse Hyperbolic Cosine | DONE
+list | ```jhta.ACOSH(df, price='Close')``` |
 ASINH | Inverse Hyperbolic Sine | DONE
+list | ```jhta.ASINH(df, price='Close')``` |
 ATANH | Inverse Hyperbolic Tangent | DONE
+list | ```jhta.ATANH(df, price='Close')``` |
 COSH | Hyperbolic Cosine | DONE
+list | ```jhta.COSH(df, price='Close')``` |
 SINH | Hyperbolic Sine | DONE
+list | ```jhta.SINH(df, price='Close')``` |
 TANH | Hyperbolic Tangent | DONE
+list | ```jhta.TANH(df, price='Close')``` |
 PI | Mathematical constant PI | DONE
+pi | ```jhta.PI()``` |
 E | Mathematical constant E | DONE
+e | ```jhta.E()``` |
 TAU | Mathematical constant TAU | DONE
+tau | ```jhta.TAU()``` |
 PHI | Mathematical constant PHI | DONE
+phi | ```jhta.PHI()``` |
 CEIL | Ceiling | DONE
+list | ```jhta.CEIL(df, price='Close')``` |
 FLOOR | Floor | DONE
+list | ```jhta.FLOOR(df, price='Close')``` |
 DEGREES | Radians to Degrees | DONE
+list | ```jhta.DEGREES(df, price='Close')``` |
 RADIANS | Degrees to Radians | DONE
+list | ```jhta.RADIANS(df, price='Close')``` |
 ADD | Addition High + Low | DONE
+list | ```jhta.ADD(df)``` |
 DIV | Division High / Low | DONE
+list | ```jhta.DIV(df)``` |
 MAX | Highest value over a specified period | DONE
+list | ```jhta.MAX(df, n, price='Close')``` |
 MAXINDEX | Index of highest value over a specified period |
 MIN | Lowest value over a specified period | DONE
+list | ```jhta.MIN(df, n, price='Close')``` |
 MININDEX | Index of lowest value over a specified period |
 MINMAX | Lowest and Highest values over a specified period |
 MINMAXINDEX | Indexes of lowest and highest values over a specified period |
 MULT | Multiply High * Low | DONE
+list | ```jhta.MULT(df)``` |
 SUB | Subtraction High - Low | DONE
+list | ```jhta.SUB(df)``` |
 SUM | Summation | DONE
+list | ```jhta.SUM(df, n, price='Close')``` |
 **[momentum_indicators](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/momentum_indicators/momentum_indicators.py)** | |
 ADX | Average Directional Movement Index |
 ADXR | Average Directional Movement Index Rating |
