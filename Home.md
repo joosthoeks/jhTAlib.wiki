@@ -3,7 +3,7 @@ import jhtalib as jhta
 ```
 Indicator / Returns | Name / Params | TODO
 --- | --- | ---
-**behavioral_techniques** | |
+**[behavioral_techniques](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/behavioral_techniques/behavioral_techniques.py)** | |
 ATH | All Time High | DONE
 LMC | Last Major Correction | DONE
 PP | Pivot Point | DONE
@@ -24,7 +24,7 @@ URANUSC | Uranus Cycle |
 NEPTUNEC | Neptune Cycle |
 PLUTOC | Pluto Cycle |
 MOONC | Moon Cycle |
-**cycle_indicators** | |
+**[cycle_indicators](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/cycle_indicators/cycle_indicators.py)** | |
 HT_DCPERIOD | Hilbert Transform - Dominant Cycle Period |
 HT_DCPHASE | Hilbert Transform - Dominant Cycle Phase |
 HT_PHASOR | Hilbert Transform - Phasor Components |
@@ -37,10 +37,10 @@ CSV2DF | CSV file 2 DataFeed | DONE
 df_dict of lists | ```jhta.CSV2DF(csv_file_path)``` |
 DF2HEIKIN_ASHI | DataFeed 2 Heikin-Ashi DataFeed | DONE
 df_dict of lists | ```jhta.DF2HEIKIN_ASHI(df)``` |
-**event_driven** | |
+**[event_driven](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/event_driven/event_driven.py)** | |
 ASI | Accumulation Swing Index (J. Welles Wilder) | DONE
 SI | Swing Index (J. Welles Wilder) | DONE
-**experimental** | |
+**[experimental](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/experimental/experimental.py)** | |
 JH_SAVGP | Swing Average Price - previous Average Price | DONE
 JH_SAVGPS | Swing Average Price - previous Average Price Summation | DONE
 JH_SCO | Swing Close - Open | DONE
@@ -53,7 +53,7 @@ JH_STYPP | Swing Typical Price - previous Typical Price | DONE
 JH_STYPPS | Swing Typical Price - previous Typical Price Summation | DONE
 JH_SWCLP | Swing Weighted Close Price - previous Weighted Close Price | DONE
 JH_SWCLPS | Swing Weighted Close Price - previous Weighted Close Price Summation | DONE
-**math_functions** | |
+**[math_functions](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/math_functions/math_functions.py)** | |
 EXP | Exponential | DONE
 LOG | Logarithm | DONE
 LOG10 | Base-10 Logarithm | DONE
@@ -89,7 +89,7 @@ MINMAXINDEX | Indexes of lowest and highest values over a specified period |
 MULT | Multiply High * Low | DONE
 SUB | Subtraction High - Low | DONE
 SUM | Summation | DONE
-**momentum_indicators** | |
+**[momentum_indicators](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/momentum_indicators/momentum_indicators.py)** | |
 ADX | Average Directional Movement Index |
 ADXR | Average Directional Movement Index Rating |
 APO | Absolute Price Oscillator | DONE
@@ -121,7 +121,7 @@ STOCHRSI | Stochastic Relative Strength Index |
 TRIX | 1-day Rate-Of-Change (ROC) of a Triple Smooth EMA |
 ULTOSC | Ultimate Oscillator |
 WILLR | Williams' %R | DONE
-**overlap_studies** | |
+**[overlap_studies](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/overlap_studies/overlap_studies.py)** | |
 BBANDS | Bollinger Bands | DONE
 BBANDW | Bollinger Band Width | DONE
 DEMA | Double Exponential Moving Average |
@@ -140,7 +140,7 @@ T3 | Triple Exponential Moving Average (T3) |
 TEMA | Triple Exponential Moving Average |
 TRIMA | Triangular Moving Average | DONE
 WMA | Weighted Moving Average |
-**pattern_recognition** | |
+**[pattern_recognition](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/pattern_recognition/pattern_recognition.py)** | |
 CDL2CROWS | Two Crows |
 CDL3BLACKCROWS | Three Black Crows |
 CDL3INSIDE | Three Inside Up/Down |
@@ -202,12 +202,12 @@ CDLTRISTAR | Tristar Pattern |
 CDLUNIQUE3RIVER | Unique 3 River |
 CDLUPSIDEGAP2CROWS | Upside Gap Two Crows |
 CDLXSIDEGAP3METHODS | Upside/Downside Gap Three Methods |
-**price_transform** | |
+**[price_transform](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/price_transform/price_transform.py)** | |
 AVGPRICE | Average Price | DONE
 MEDPRICE | Median Price | DONE
 TYPPRICE | Typical Price | DONE
 WCLPRICE | Weighted Close Price | DONE
-**statistic_functions** | |
+**[statistic_functions](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/statistic_functions/statistic_functions.py)** | |
 MEAN | Arithmetic mean (average) of data | DONE
 HARMONIC_MEAN | Harmonic mean of data | DONE
 MEDIAN | Median (middle value) of data | DONE
@@ -219,11 +219,11 @@ PSTDEV | Population standard deviation of data | DONE
 PVARIANCE | Population variance of data | DONE
 STDEV | Sample standard deviation of data | DONE
 VARIANCE | Sample variance of data | DONE
-**volatility_indicators** | |
+**[volatility_indicators](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/volatility_indicators/volatility_indicators.py)** | |
 ATR | Average True Range | DONE
 NATR | Normalized Average True Range |
 TRANGE | True Range | DONE
-**volume_indicators** | |
+**[volume_indicators](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/volume_indicators/volume_indicators.py)** | |
 AD | Chaikin A/D Line | DONE
 ADOSC | Chaikin A/D Oscillator |
 OBV | On Balance Volume | DONE
