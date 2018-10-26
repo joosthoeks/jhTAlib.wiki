@@ -1,4 +1,7 @@
-Indicator | Name | TODO
+```
+import jhtalib as jhta
+```
+Indicator / Returns | Name / Params | TODO
 --- | --- | ---
 **behavioral_techniques** | |
 ATH | All Time High | DONE
@@ -29,9 +32,11 @@ HT_SINE | Hilbert Transform - SineWave |
 HT_TRENDLINE | Hilbert Transform - Instantaneous Trendline |
 HT_TRENDMODE | Hilbert Transform - Trend vs Cycle Mode |
 TS | Trend Score | DONE
-**data** | |
+**[data](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/data/data.py)** | |
 CSV2DF | CSV file 2 DataFeed | DONE
+df_dict of lists | ```jhta.CSV2DF(csv_file_path)``` |
 DF2HEIKIN_ASHI | DataFeed 2 Heikin-Ashi DataFeed | DONE
+df_dict of lists | ```jhta.DF2HEIKIN_ASHI(df)``` |
 **event_driven** | |
 ASI | Accumulation Swing Index (J. Welles Wilder) | DONE
 SI | Swing Index (J. Welles Wilder) | DONE
