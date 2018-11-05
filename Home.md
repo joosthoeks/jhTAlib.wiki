@@ -181,6 +181,8 @@ ULTOSC | Ultimate Oscillator |
 WILLR | Williams' %R | DONE
 list | ```jhta.WILLR(df, n)``` |
 **[overlap_studies](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/overlap_studies/overlap_studies.py)** | |
+AVG | Average | DONE
+list | ```jhta.AVG(df, price='Close')``` |
 BBANDS | Bollinger Bands | DONE
 dict of lists | ```jhta.BBANDS(df, n, f=2)``` |
 BBANDW | Bollinger Band Width | DONE
