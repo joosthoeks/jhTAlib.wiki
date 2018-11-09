@@ -172,7 +172,8 @@ ROC | Rate of Change |
 ROCP | Rate of Change Percentage |
 ROCR | Rate of Change Ratio |
 ROCR100 | Rate of Change Ratio 100 scale |
-RSI | Relative Strength Index |
+RSI | Relative Strength Index | DONE
+list | ```jhta.RSI(df, n, price='Close')``` |
 STOCH | Stochastic |
 STOCHF | Stochastic Fast |
 STOCHRSI | Stochastic Relative Strength Index |
