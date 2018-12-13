@@ -168,10 +168,14 @@ list | ```jhta.MOM(df, n, price='Close')``` |
 PLUS_DI | Plus Directional Indicator |
 PLUS_DM | Plus Directional Movement |
 PPO | Percentage Price Oscillator |
-ROC | Rate of Change |
-ROCP | Rate of Change Percentage |
-ROCR | Rate of Change Ratio |
-ROCR100 | Rate of Change Ratio 100 scale |
+ROC | Rate of Change | DONE
+list | ```jhta.ROC(df, n, price='Close')``` |
+ROCP | Rate of Change Percentage | DONE
+list | ```jhta.ROCP(df, n, price='Close')``` |
+ROCR | Rate of Change Ratio | DONE
+list | ```jhta.ROCR(df, n, price='Close')``` |
+ROCR100 | Rate of Change Ratio 100 scale | DONE
+list | ```jhta.ROCR100(df, n, price='Close')``` |
 RSI | Relative Strength Index | DONE
 list | ```jhta.RSI(df, n, price='Close')``` |
 STOCH | Stochastic |
