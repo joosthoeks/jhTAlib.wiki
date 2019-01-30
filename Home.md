@@ -77,6 +77,11 @@ JH_SWCLP | Swing Weighted Close Price - previous Weighted Close Price | DONE
 list | ```jhta.JH_SWCLP(df)``` |
 JH_SWCLPS | Swing Weighted Close Price - previous Weighted Close Price Summation | DONE
 list | ```jhta.JH_SWCLPS(df)``` |
+**[general](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/general/general.py)** | |
+AVG | Average | DONE
+list | ```jhta.AVG(df, price='Close')``` |
+MED | Median | DONE
+list | ```jhta.MED(df, price='Close')``` |
 **[math_functions](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/math_functions/math_functions.py)** | |
 EXP | Exponential | DONE
 list | ```jhta.EXP(df, price='Close')``` |
@@ -186,10 +191,6 @@ ULTOSC | Ultimate Oscillator |
 WILLR | Williams' %R | DONE
 list | ```jhta.WILLR(df, n)``` |
 **[overlap_studies](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/overlap_studies/overlap_studies.py)** | |
-AVG | Average | DONE
-list | ```jhta.AVG(df, price='Close')``` |
-MED | Median | DONE
-list | ```jhta.MED(df, price='Close')``` |
 BBANDS | Bollinger Bands | DONE
 dict of lists | ```jhta.BBANDS(df, n, f=2)``` |
 BBANDW | Bollinger Band Width | DONE
