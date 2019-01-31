@@ -84,6 +84,8 @@ MED | Median | DONE
 list | ```jhta.MED(df, price='Close')``` |
 NORMALIZE | Normalize |
 STANDARDIZE | Standardize |
+COV | Covariance |
+BETA | Beta |
 **[math_functions](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/math_functions/math_functions.py)** | |
 EXP | Exponential | DONE
 list | ```jhta.EXP(df, price='Close')``` |
