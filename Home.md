@@ -124,13 +124,13 @@ list | ```jhta.SINH(df, price='Close')``` |
 TANH | Hyperbolic Tangent | DONE
 list | ```jhta.TANH(df, price='Close')``` |
 PI | Mathematical constant PI | DONE
-pi | ```jhta.PI()``` |
+float | ```jhta.PI()``` |
 E | Mathematical constant E | DONE
-e | ```jhta.E()``` |
+float | ```jhta.E()``` |
 TAU | Mathematical constant TAU | DONE
-tau | ```jhta.TAU()``` |
+float | ```jhta.TAU()``` |
 PHI | Mathematical constant PHI | DONE
-phi | ```jhta.PHI()``` |
+float | ```jhta.PHI()``` |
 CEIL | Ceiling | DONE
 list | ```jhta.CEIL(df, price='Close')``` |
 FLOOR | Floor | DONE
