@@ -82,10 +82,14 @@ AVG | Average | DONE
 list | ```jhta.AVG(df, price='Close')``` |
 MED | Median | DONE
 list | ```jhta.MED(df, price='Close')``` |
-NORMALIZE | Normalize |
-STANDARDIZE | Standardize |
-COV | Covariance |
-BETA | Beta |
+NORMALIZE | Normalize | DONE
+list | ```jhta.NORMALIZE(df, price_max='High', price_min='Low', price='Close')``` |
+STANDARDIZE | Standardize | DONE
+list | ```jhta.STANDARDIZE(df, price='Close')``` |
+COV | Covariance | DONE
+float | ```jhta.COV(list1, list2)``` |
+BETA | Beta | DONE
+list | ```jhta.BETA(df1, df2, price1='Close', price2='Close')``` |
 **[math_functions](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/math_functions/math_functions.py)** | |
 EXP | Exponential | DONE
 list | ```jhta.EXP(df, price='Close')``` |
