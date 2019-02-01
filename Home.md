@@ -90,6 +90,10 @@ COV | Covariance | DONE
 float | ```jhta.COV(list1, list2)``` |
 BETA | Beta | DONE
 list | ```jhta.BETA(df1, df2, price1='Close', price2='Close')``` |
+HR | Hit Rate / Win Rate |
+PLR | Profit/Loss Ratio |
+EV | Expected Value |
+POR | Probability of Ruin (Table of Lucas and LeBeau) |
 **[math_functions](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/math_functions/math_functions.py)** | |
 EXP | Exponential | DONE
 list | ```jhta.EXP(df, price='Close')``` |
