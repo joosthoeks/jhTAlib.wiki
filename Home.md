@@ -96,7 +96,7 @@ PLR | Profit/Loss Ratio | DONE
 float | ```jhta.PLR(avg_trade_profit_float, avg_trade_loss_float)``` |
 EV | Expected Value | DONE
 float | ```jhta.EV(hitrade_float, avg_trade_profit_float, avg_trade_loss_float)``` |
-POR | Probability of Ruin (Table of Lucas and LeBeau) | PARTLY
+POR | Probability of Ruin (Table of Lucas and LeBeau) | DONE
 int | ```jhta.POR(hitrade_float, profit_loss_ratio_float)``` |
 **[math_functions](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/math_functions/math_functions.py)** | |
 EXP | Exponential | DONE
