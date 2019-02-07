@@ -45,6 +45,7 @@ CSV2DF | CSV file 2 DataFeed | DONE
 dict of lists | ```jhta.CSV2DF(csv_file_path)``` |
 DF2CSV | DataFeed 2 CSV file | DONE
 csv file | ```jhta.DF2CSV(df, csv_file_path)``` |
+DF2DFREV | DataFeed 2 DataFeed Reversed |
 DF2HEIKIN_ASHI | DataFeed 2 Heikin-Ashi DataFeed | DONE
 dict of lists | ```jhta.DF2HEIKIN_ASHI(df)``` |
 **[event_driven](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/event_driven/event_driven.py)** | |
