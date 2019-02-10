@@ -100,6 +100,10 @@ EV | Expected Value | DONE
 float | ```jhta.EV(hitrade_float, avg_trade_profit_float, avg_trade_loss_float)``` |
 POR | Probability of Ruin (Table of Lucas and LeBeau) | DONE
 int | ```jhta.POR(hitrade_float, profit_loss_ratio_float)``` |
+**[information](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/information/information.py)** | |
+INFO | Print df Information |
+INFO_TRADES | Print Trades Information | DONE
+print | ```jhta.INFO_TRADES(profit_trades_list, loss_trades_list)``` |
 **[math_functions](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/math_functions/math_functions.py)** | |
 EXP | Exponential | DONE
 list | ```jhta.EXP(df, price='Close')``` |
