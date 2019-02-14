@@ -80,10 +80,6 @@ list | ```jhta.JH_SWCLP(df)``` |
 JH_SWCLPS | Swing Weighted Close Price - previous Weighted Close Price Summation | DONE
 list | ```jhta.JH_SWCLPS(df)``` |
 **[general](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/general/general.py)** | |
-AVG | Average | DONE
-list | ```jhta.AVG(df, price='Close')``` |
-MED | Median | DONE
-list | ```jhta.MED(df, price='Close')``` |
 NORMALIZE | Normalize | DONE
 list | ```jhta.NORMALIZE(df, price_max='High', price_min='Low', price='Close')``` |
 STANDARDIZE | Standardize | DONE
@@ -95,13 +91,14 @@ list | ```jhta.BETA(df1, df2, price1='Close', price2='Close')``` |
 HR | Hit Rate / Win Rate | DONE
 float | ```jhta.HR(hit_trades_int, total_trades_int)``` |
 PLR | Profit/Loss Ratio | DONE
-float | ```jhta.PLR(avg_trade_profit_float, avg_trade_loss_float)``` |
+float | ```jhta.PLR(mean_trade_profit_float, mean_trade_loss_float)``` |
 EV | Expected Value | DONE
-float | ```jhta.EV(hitrade_float, avg_trade_profit_float, avg_trade_loss_float)``` |
+float | ```jhta.EV(hitrade_float, mean_trade_profit_float, mean_trade_loss_float)``` |
 POR | Probability of Ruin (Table of Lucas and LeBeau) | DONE
 int | ```jhta.POR(hitrade_float, profit_loss_ratio_float)``` |
 **[information](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/information/information.py)** | |
-INFO | Print df Information |
+INFO | Print df Information | DONE
+print | ```jhta.INFO(df, price='Close')``` |
 INFO_TRADES | Print Trades Information | DONE
 print | ```jhta.INFO_TRADES(profit_trades_list, loss_trades_list)``` |
 **[math_functions](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/math_functions/math_functions.py)** | |
