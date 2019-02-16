@@ -88,6 +88,9 @@ COV | Covariance | DONE
 float | ```jhta.COV(list1, list2)``` |
 BETA | Beta | DONE
 list | ```jhta.BETA(df1, df2, price1='Close', price2='Close')``` |
+CP | Comparative Performance |
+CRSI | Comparative Relative Strength Index |
+CS | Comparative Strength |
 HR | Hit Rate / Win Rate | DONE
 float | ```jhta.HR(hit_trades_int, total_trades_int)``` |
 PLR | Profit/Loss Ratio | DONE
