@@ -85,8 +85,9 @@ list | ```jhta.NORMALIZE(df, price_max='High', price_min='Low', price='Close')``
 STANDARDIZE | Standardize | DONE
 list | ```jhta.STANDARDIZE(df, price='Close')``` |
 COV | Covariance | DONE
-float | ```jhta.COV(df1, df2, price1='Close', price2='Close')``` |
-COVARIANCE | Covariance |
+float | ```jhta.COV(list1, list2)``` |
+COVARIANCE | Covariance | DONE
+list | ```jhta.COVARIANCE(df1, df2, n, price1='Close', price2='Close')``` |
 BETA | Beta | DONE
 list | ```jhta.BETA(df1, df2, price1='Close', price2='Close')``` |
 CP | Comparative Performance |
