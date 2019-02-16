@@ -86,6 +86,7 @@ STANDARDIZE | Standardize | DONE
 list | ```jhta.STANDARDIZE(df, price='Close')``` |
 COV | Covariance | DONE
 float | ```jhta.COV(df1, df2, price1='Close', price2='Close')``` |
+COVARIANCE | Covariance |
 BETA | Beta | DONE
 list | ```jhta.BETA(df1, df2, price1='Close', price2='Close')``` |
 CP | Comparative Performance |
