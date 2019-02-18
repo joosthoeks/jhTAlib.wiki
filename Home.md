@@ -89,10 +89,13 @@ float | ```jhta.COV(list1, list2)``` |
 COVARIANCE | Covariance | DONE
 list | ```jhta.COVARIANCE(df1, df2, n, price1='Close', price2='Close')``` |
 BETA | Beta | DONE
-list | ```jhta.BETA(df1, df2, price1='Close', price2='Close')``` |
-CP | Comparative Performance |
-CRSI | Comparative Relative Strength Index |
-CS | Comparative Strength |
+list | ```jhta.BETA(df1, df2, n, price1='Close', price2='Close')``` |
+CP | Comparative Performance | DONE
+list | ```jhta.CP(df1, df2, price1='Close', price2='Close')``` |
+CRSI | Comparative Relative Strength Index | DONE
+list | ```jhta.CRSI(df1, df2, n, price1='Close', price2='Close')``` |
+CS | Comparative Strength | DONE
+list | ```jhta.CS(df1, df2, price1='Close', price2='Close')``` |
 HR | Hit Rate / Win Rate | DONE
 float | ```jhta.HR(hit_trades_int, total_trades_int)``` |
 PLR | Profit/Loss Ratio | DONE
@@ -221,6 +224,8 @@ BBANDW | Bollinger Band Width | DONE
 list | ```jhta.BBANDW(df, n, f=2)``` |
 DEMA | Double Exponential Moving Average |
 EMA | Exponential Moving Average |
+ENVP | Envelope Percent | DONE
+dict of lists | ```jhta.ENVP(df, pct=.01, price='Close')``` |
 KAMA | Kaufman Adaptive Moving Average |
 MA | Moving Average |
 MAMA | MESA Adaptive Moving Average |
