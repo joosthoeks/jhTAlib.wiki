@@ -85,7 +85,9 @@ list | ```jhta.NORMALIZE(df, price_max='High', price_min='Low', price='Close')``
 STANDARDIZE | Standardize | DONE
 list | ```jhta.STANDARDIZE(df, price='Close')``` |
 LSR | Least Squares Regression | DONE
-list | ```jhta.LSR(df, price='Close')``` |
+list | ```jhta.LSR(df, price='Close', predictions_int=0)``` |
+SLR | Simple Linear Regression | DONE
+list | ```jhta.SLR(df, price='Close', predictions_int=0)``` |
 SPREAD | Spread | DONE
 list | ```jhta.SPREAD(df1, df2, price1='Close', price2='Close')``` |
 COV | Covariance | DONE
