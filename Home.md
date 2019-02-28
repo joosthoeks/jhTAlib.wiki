@@ -49,6 +49,10 @@ DF2DFREV | DataFeed 2 DataFeed Reversed | DONE
 dict of lists | ```jhta.DF2DFREV(df)``` |
 DF2DFWIN | DataFeed 2 DataFeed Window | DONE
 dict of lists | ```jhta.DF2DFWIN(df, start=0, end=10)``` |
+DF_HEAD | DataFeed HEAD | DONE
+dict of lists | ```jhta.DF_HEAD(df, n=5)``` |
+DF_TAIL | DataFeed TAIL | DONE
+dict of lists | ```jhta.DF_TAIL(df, n=5)``` |
 DF2HEIKIN_ASHI | DataFeed 2 Heikin-Ashi DataFeed | DONE
 dict of lists | ```jhta.DF2HEIKIN_ASHI(df)``` |
 **[event_driven](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/event_driven/event_driven.py)** | |
