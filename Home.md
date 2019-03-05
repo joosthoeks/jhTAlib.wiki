@@ -42,19 +42,21 @@ TS | Trend Score | DONE
 list | ```jhta.TS(df, n, price='Close')``` |
 **[data](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/data/data.py)** | |
 CSV2DF | CSV file 2 DataFeed | DONE
-dict of lists | ```jhta.CSV2DF(csv_file_path)``` |
+dict of tuples | ```jhta.CSV2DF(csv_file_path)``` |
+CSVURL2DF | CSV file url 2 DataFeed | DONE
+dict of tuples | ```jhta.CSVURL2DF(csv_file_url)``` |
 DF2CSV | DataFeed 2 CSV file | DONE
 csv file | ```jhta.DF2CSV(df, csv_file_path)``` |
 DF2DFREV | DataFeed 2 DataFeed Reversed | DONE
-dict of lists | ```jhta.DF2DFREV(df)``` |
+dict of tuples | ```jhta.DF2DFREV(df)``` |
 DF2DFWIN | DataFeed 2 DataFeed Window | DONE
-dict of lists | ```jhta.DF2DFWIN(df, start=0, end=10)``` |
+dict of tuples | ```jhta.DF2DFWIN(df, start=0, end=10)``` |
 DF_HEAD | DataFeed HEAD | DONE
-dict of lists | ```jhta.DF_HEAD(df, n=5)``` |
+dict of tuples | ```jhta.DF_HEAD(df, n=5)``` |
 DF_TAIL | DataFeed TAIL | DONE
-dict of lists | ```jhta.DF_TAIL(df, n=5)``` |
+dict of tuples | ```jhta.DF_TAIL(df, n=5)``` |
 DF2HEIKIN_ASHI | DataFeed 2 Heikin-Ashi DataFeed | DONE
-dict of lists | ```jhta.DF2HEIKIN_ASHI(df)``` |
+dict of tuples | ```jhta.DF2HEIKIN_ASHI(df)``` |
 **[event_driven](https://github.com/joosthoeks/jhTAlib/blob/master/jhtalib/event_driven/event_driven.py)** | |
 ASI | Accumulation Swing Index (J. Welles Wilder) | DONE
 list | ```jhta.ASI(df, L)``` |
